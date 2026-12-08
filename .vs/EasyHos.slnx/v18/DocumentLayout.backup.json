@@ -1,0 +1,246 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\EasyHos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\easyhosinstaller.iss||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:easyhosinstaller.iss||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\forms\\maintenancemodedialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:forms\\maintenancemodedialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\forms\\maindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:forms\\maindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\forms\\hosteditordialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:forms\\hosteditordialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\forms\\gitcredentialdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:forms\\gitcredentialdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\forms\\fileeditordialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:forms\\fileeditordialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\forms\\domainsexplorerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:forms\\domainsexplorerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\forms\\deploymentactionwizardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:forms\\deploymentactionwizardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\forms\\customcommandsdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:forms\\customcommandsdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\forms\\createprojectwizardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:forms\\createprojectwizardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|d:\\projects\\easyhos\\services\\securityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD5776F-674B-4F18-9BEB-D3DC45969500}|EasyHos.csproj|solutionrelative:services\\securityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 738,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EasyHosInstaller.iss",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\EasyHosInstaller.iss",
+              "RelativeDocumentMoniker": "EasyHosInstaller.iss",
+              "ToolTip": "D:\\Projects\\EasyHos\\EasyHosInstaller.iss*",
+              "RelativeToolTip": "EasyHosInstaller.iss*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALsSURBVDhPfVNbSFRRFF333pk7M5rjazTNVyqiY/bQwDTJxCijiAg0i0IqH6F\u002BWPQTCEEP6cP6iogkRQo00iLBwPIjsjQogsRQ0coJUYRGUxsdZuaee9pzr4p91ILNuZy71zpnr7O3gHVobH3BVZWDc4qVvfUQBQFezzJEUTxef764Q0tcj5vNXbT1fzQ0PeXX73XwhvudJ/wcUWOuQFBVbZ13uTE0uYBppwtcZfDfSqHw\u002BBi8Xh\u002ByszKgct5OIiUGjbGCX4uLuNo3i8FZhpnfDIMTbkS5pnD7iA2H8tKIREl064GPgzDJMpjKnkg6FQgtOHcs\u002BmBZaaHdhn2JZsTbZPAgIz4syWjv7INNcSJrSzJyMtORm2VH/s50vPs0rJcgbrRLG4uqH\u002BfZo5EXZURWuBFJVgPigiQERwYASQm4cLcLY19/wMdUKoPBozAwRdEF1LCMWlPUZjmacl30c9LFMOtWseDlWPYo2BQmIi41Brda2uAlH3xUi0/h5A2D7oG0IT/C4sPMkoKxeQUmSYBjkeGz04fieAEPKwspqRBtPa/hIRNFyQCDyMkDVRcID/eFlmeaUdu/gORQE2RRwNQSg2P6J9xeBwaSVOxOiQVxqAQOgTMYJZH8JAHBYjXeqDtdMDLyHXPjy5gLCaf3pP5yzWOb1YXmU9lQlxfwdmgUzkWX9pwCvYRCXnDGSJTjaEnRXrFqTwoOW6eRo46iOsaJ92UJGLy0H45vY9h1sg4tz3oQERYJxgXNSEZC1AtUAlOGh8YdKNiehu7Lpf6KNHyZmMSB2ivo7e0HvG7kZmyFPTUdXnLf3/\u002BaAN1Am4XA6MSGMxUVdQnxCYHWMBued79Cz8s3sISE0HvvQE3VWcTFxmqmqRQClRgcKKOp5ZEusIqa\u002BkZeVl5J7asn0tBQSNq3RlybHV3gQUvr37NgNltgNctahASYtTVQlhBkMsBqkRG0GgEyafipZKhO1XHx2h06nNxdO\u002Bnf8JchiiL\u002BAB0NbGWBCexRAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-12-08T18:42:29.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MaintenanceModeDialog.cs",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\Forms\\MaintenanceModeDialog.cs",
+              "RelativeDocumentMoniker": "Forms\\MaintenanceModeDialog.cs",
+              "ToolTip": "D:\\Projects\\EasyHos\\Forms\\MaintenanceModeDialog.cs",
+              "RelativeToolTip": "Forms\\MaintenanceModeDialog.cs",
+              "ViewState": "AgIAAA8AAACAmZmZmZkZwBgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:28:56.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainDashboardForm.cs",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\Forms\\MainDashboardForm.cs",
+              "RelativeDocumentMoniker": "Forms\\MainDashboardForm.cs",
+              "ToolTip": "D:\\Projects\\EasyHos\\Forms\\MainDashboardForm.cs",
+              "RelativeToolTip": "Forms\\MainDashboardForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:28:32.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.cs",
+              "ToolTip": "D:\\Projects\\EasyHos\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "Forms\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:28:23.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HostEditorDialog.cs",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\Forms\\HostEditorDialog.cs",
+              "RelativeDocumentMoniker": "Forms\\HostEditorDialog.cs",
+              "ToolTip": "D:\\Projects\\EasyHos\\Forms\\HostEditorDialog.cs",
+              "RelativeToolTip": "Forms\\HostEditorDialog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:28:13.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GitCredentialDialog.cs",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\Forms\\GitCredentialDialog.cs",
+              "RelativeDocumentMoniker": "Forms\\GitCredentialDialog.cs",
+              "ToolTip": "D:\\Projects\\EasyHos\\Forms\\GitCredentialDialog.cs",
+              "RelativeToolTip": "Forms\\GitCredentialDialog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:28:04.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FileEditorDialog.cs",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\Forms\\FileEditorDialog.cs",
+              "RelativeDocumentMoniker": "Forms\\FileEditorDialog.cs",
+              "ToolTip": "D:\\Projects\\EasyHos\\Forms\\FileEditorDialog.cs",
+              "RelativeToolTip": "Forms\\FileEditorDialog.cs",
+              "ViewState": "AgIAAAoAAACQZmZmZmY8wBQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:27:53.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DomainsExplorerForm.cs",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\Forms\\DomainsExplorerForm.cs",
+              "RelativeDocumentMoniker": "Forms\\DomainsExplorerForm.cs",
+              "ToolTip": "D:\\Projects\\EasyHos\\Forms\\DomainsExplorerForm.cs",
+              "RelativeToolTip": "Forms\\DomainsExplorerForm.cs",
+              "ViewState": "AgIAAC4AAADAZmZmZmY2wDUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:27:38.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DeploymentActionWizardForm.cs",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\Forms\\DeploymentActionWizardForm.cs",
+              "RelativeDocumentMoniker": "Forms\\DeploymentActionWizardForm.cs",
+              "ToolTip": "D:\\Projects\\EasyHos\\Forms\\DeploymentActionWizardForm.cs",
+              "RelativeToolTip": "Forms\\DeploymentActionWizardForm.cs",
+              "ViewState": "AgIAABoAAAAAoJmZmZnZvyYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:27:26.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomCommandsDialog.cs",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\Forms\\CustomCommandsDialog.cs",
+              "RelativeDocumentMoniker": "Forms\\CustomCommandsDialog.cs",
+              "ToolTip": "D:\\Projects\\EasyHos\\Forms\\CustomCommandsDialog.cs",
+              "RelativeToolTip": "Forms\\CustomCommandsDialog.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwCIAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:27:13.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateProjectWizardForm.cs",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\Forms\\CreateProjectWizardForm.cs",
+              "RelativeDocumentMoniker": "Forms\\CreateProjectWizardForm.cs",
+              "ToolTip": "D:\\Projects\\EasyHos\\Forms\\CreateProjectWizardForm.cs",
+              "RelativeToolTip": "Forms\\CreateProjectWizardForm.cs",
+              "ViewState": "AgIAACIAAACAZmZmZmYuwC0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:26:14.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SecurityService.cs",
+              "DocumentMoniker": "D:\\Projects\\EasyHos\\Services\\SecurityService.cs",
+              "RelativeDocumentMoniker": "Services\\SecurityService.cs",
+              "ToolTip": "D:\\Projects\\EasyHos\\Services\\SecurityService.cs",
+              "RelativeToolTip": "Services\\SecurityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:41:05.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 609,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
